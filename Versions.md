@@ -23,7 +23,7 @@ compile 'com.zandero:rest.vertx:0.3'
 compile 'com.zandero:rest.vertx:0.3'
 ```
 ## 03-Jul-2017
-* Fixed #1
+* Fixed [#1](https://github.com/zandero/rest.vertx/issues/1)
 * Added exception handlers and exception response customization _@CatchWith_
 ```xml
 <dependency>      
