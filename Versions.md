@@ -19,10 +19,10 @@ compile 'com.zandero:rest.vertx:0.4'
 <dependency>      
      <groupId>com.zandero</groupId>      
      <artifactId>rest.vertx</artifactId>      
-     <version>0.3</version>      
+     <version>0.4</version>      
 </dependency>
 
-compile 'com.zandero:rest.vertx:0.3'
+compile 'com.zandero:rest.vertx:0.4'
 ```
 ## 03-Jul-2017
 * Fixed [#1](https://github.com/zandero/rest.vertx/issues/1)
