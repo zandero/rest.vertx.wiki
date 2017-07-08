@@ -11,8 +11,10 @@ compile 'com.zandero:rest.vertx:0.3'
 ```
 
 # History
-## 07-Jul-2017
+## 08-Jul-2017
 * Type safety checks when binding writers and readers - _as far as possible_
+* Build in JSON reader and writer bound to _io.vertx.core.json.Json.mapper_  
+
 ```xml
 <dependency>      
      <groupId>com.zandero</groupId>      
