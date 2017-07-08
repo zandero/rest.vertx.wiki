@@ -4,10 +4,10 @@
 <dependency>      
      <groupId>com.zandero</groupId>      
      <artifactId>rest.vertx</artifactId>      
-     <version>0.3</version>      
+     <version>0.4</version>      
 </dependency>
 
-compile 'com.zandero:rest.vertx:0.3'
+compile 'com.zandero:rest.vertx:0.4'
 ```
 
 # History
