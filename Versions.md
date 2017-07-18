@@ -4,13 +4,29 @@
 <dependency>      
      <groupId>com.zandero</groupId>      
      <artifactId>rest.vertx</artifactId>      
-     <version>0.4</version>      
+     <version>0.5</version>      
 </dependency>
 
-compile 'com.zandero:rest.vertx:0.4'
+compile 'com.zandero:rest.vertx:0.5'
 ```
 
 # History
+## 18-Jul-2017
+* Strengthened type safety where possible (fail as soon as possible)
+* Cleaned up simplified exception handling 
+* Support for multiple exception handlers in @CatchWith
+* Support for global exception handlers
+
+```xml
+<dependency>      
+     <groupId>com.zandero</groupId>      
+     <artifactId>rest.vertx</artifactId>      
+     <version>0.5</version>      
+</dependency>
+
+compile 'com.zandero:rest.vertx:0.5'
+```
+
 ## 08-Jul-2017
 * Type safety checks when binding writers and readers - _as far as possible_
 * Build in JSON reader and writer bound to _io.vertx.core.json.Json.mapper_  
